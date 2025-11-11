@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700&family=Lexend+Deca:wght@400;700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+
+    /* colors */
+    --Gold-500: hsl(31, 77%, 52%);
+    --Cyan-800: hsl(184, 100%, 22%);
+    --Green-950: hsl(179, 100%, 13%);
+    --para: hsla(0, 0%, 100%, 0.75);
+    --bhb: hsl(0, 0%, 95%);
+
+    /* Font Size */
+    --fs:0.9375rem;
+    --fs-h:2.5rem;
+
+    /* Font Weight */
+    --fw-400:400;
+    --fw-700:700;
+
+    /* Font Family */
+    --ff-heading:'Big Shoulders Display',san-serif;
+    --ff-paragraph:'Lexend Deca',san-serif;
+
+    /* Card Radius */
+    --card-radius: 1.25rem;
+
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color:var(--bhb) ;
+    gap:1rem;
+}
+.component{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 20rem;
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 1rem;
+    margin-top: 4rem;
+    overflow: hidden;
+}
+.preview-card1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap:1.5rem;
+    padding: 4rem;
+    background-color: var(--Gold-500);
+    border-top-right-radius: 1.25rem;
+    border-top-left-radius: 1.25rem;
+    height: 100%;
+}
+.preview-content{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.preview-card2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap:1.5rem;
+    padding: 4rem;
+    background-color: var(--Cyan-800);
+    height: 100%;
+}
+.preview-card3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap:1.5rem;
+    padding: 4rem;
+    background-color: var(--Green-950);
+    border-bottom-right-radius: 1.25rem;
+    border-bottom-left-radius: 1.25rem;
+    height: 100%;
+}
+img{
+    display: block;
+    width: 4rem;
+    height: auto;
+}
+.blog-heading{
+    font-family: var(--ff-heading);
+    font-weight: var(--fw-700);
+    color: var(--bhb);
+    font-size: var(--fs-h);
+
+}
+.blog-para{
+    font-size: var(--fs);
+    font-weight: var(--fw-400);
+    font-family: var(--ff-paragraph);
+    line-height: 150%;
+    color: var(--para);
+    letter-spacing: 0.0125rem;
+}
+.btn {
+  background-color: var(--bhb);
+  text-decoration: none;
+  font-size: var(--fs);
+  font-weight: var(--fw-400);
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  transition: color 0.5s, background-color 0.5s, border 0.5s;
+}
+.btn:hover{
+    border: 0.125rem solid var(--bhb);
+    color: var(--para);
+    background-color: transparent;
+    transition: color 0.5ms ease-out;
+}
+.sedan { color: var(--Gold-500); }
+.suvs { color: var(--Cyan-800); }
+.luxury { color: var(--Green-950); }
+@media(min-width:748px){
+    body{
+        height: 100vh;
+    }
+    .component{
+        max-width: 900px;
+        flex-direction: row;
+        height: auto;
+        margin: 0;
+    }
+    .preview-card1{
+        border-bottom-left-radius: var(--card-radius);
+        border-top-left-radius: var(--card-radius);
+        border-top-right-radius: 0;
+        gap:2.5rem;
+    }
+    .preview-card2{
+        gap:2.5rem;
+    }
+    .preview-card3{
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: var(--card-radius);
+        border-top-left-radius: 0;
+        border-top-right-radius: var(--card-radius);
+        gap:2.5rem;
+    }
+
+}
+.attribution { font-size: 11px; text-align: center; }
+.attribution a {
+     color: hsl(228, 45%, 44%);
+     text-decoration: none;
+}
